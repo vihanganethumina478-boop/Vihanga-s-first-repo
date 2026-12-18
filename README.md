@@ -2,7 +2,7 @@
 
 ### 🚀 Welcome to my very first GitHub repository!
 
-Welcome to **Vihanga's First Repo** — the beginning of my journey into the world of programming, Robotic, and open-source.
+Welcome to **Vihanga's First Repo** — the beginning of my journey into the world of programming, Robotic
 
 This repository is where my coding journey starts. I'm here to learn, experiment, make mistakes, solve problems, and most importantly, keep improving every day.
 
